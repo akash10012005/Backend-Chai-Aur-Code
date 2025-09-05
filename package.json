@@ -1,0 +1,15 @@
+{
+  "name": "01_fristclass",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Akash Sardar",
+  "license": "ISC",
+  "description": "Frist backend app with the help of Chai aur Code youtube chanle",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
